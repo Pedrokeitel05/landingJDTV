@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth; /* Ativa a rolagem suave nativa do navegador */
+  }
+
+  body {
+    @apply antialiased bg-[#0E0E0E] text-white;
+    font-family: 'Arial', sans-serif; /* Define Arial como padrão global para todo o site */
+  }
+}
+
+/* --- Estilos dos Carrosséis (Swiper) --- */
+.sports-swiper .swiper-button-next,
+.sports-swiper .swiper-button-prev,
+.trending-swiper .swiper-button-next,
+.trending-swiper .swiper-button-prev {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.sports-swiper .swiper-button-next:hover,
+.sports-swiper .swiper-button-prev:hover,
+.trending-swiper .swiper-button-next:hover,
+.trending-swiper .swiper-button-prev:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sports-swiper .swiper-button-next::after,
+.sports-swiper .swiper-button-prev::after,
+.trending-swiper .swiper-button-next::after,
+.trending-swiper .swiper-button-prev::after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.sports-swiper .swiper-pagination-bullet {
+  background: #fff !important;
+  opacity: 0.3 !important;
+  width: 10px !important;
+  height: 10px !important;
+  transition: all 0.3s ease !important;
+}
+
+.sports-swiper .swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  width: 30px !important;
+  border-radius: 5px !important;
+  /* Gradiente Roxo -> Azul nos pontos de paginação */
+  background: linear-gradient(to right, #8A00AD, #1BA6EC) !important;
+}
+
+/* --- Estilização da Barra de Rolagem (Scrollbar) Personalizada --- */
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1BA6EC #0E0E0E;
+}
+
+/* Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #0E0E0E;
+  border-radius: 5px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #1BA6EC; /* Azul da marca */
+  border-radius: 14px;
+  border: 2px solid #0E0E0E;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #8A00AD; /* Roxo da marca no hover */
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
