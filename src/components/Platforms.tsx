@@ -45,7 +45,7 @@ export default function Platforms() {
         <h2 className="text-4xl md:text-[46px] font-bold text-white mb-16 md:mb-24 leading-tight tracking-tight">
           {/* Aplicando o gradiente APENAS em "Instale o KStream" */}
           <span className="bg-gradient-to-r from-[#8A00AD] to-[#1BA6EC] bg-clip-text text-transparent">
-            Instale o KStream
+            Instale nosso app
           </span>{' '}
           na sua SmartTV,
           <br />

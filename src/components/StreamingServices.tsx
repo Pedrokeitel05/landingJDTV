@@ -42,7 +42,7 @@ export default function StreamingServices() {
           
           {/* Descrição */}
           <p className="text-gray-400 text-base md:text-lg leading-relaxed">
-            Chega de pagar várias contas. Com o KStream você economiza <strong className="text-white">R$3.876</strong> por ano. Com uma única assinatura, você tem acesso a todos os streaming, pague uma leve todos.
+            Chega de pagar várias contas. Com o JDtv você economiza <strong className="text-white">R$3.876</strong> por ano. Com uma única assinatura, você tem acesso a todos os streaming, pague uma leve todos.
           </p>
         </div>
 

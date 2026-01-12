@@ -1,7 +1,7 @@
 import { ShieldCheck } from 'lucide-react';
 
 // Substitua "NomeDoSeuBot" pelo nome de usuário real do seu bot, começando com @
-const TELEGRAM_LINK = "https://t.me/kstreambr?text=Ol%C3%A1!%20Desejo%20testar%20a%20plataforma." 
+const WHATSAPP_LINK = "https://wa.me/5535997318928?text=Olá!%20Desejo%20testar%20a%20plataforma%20JDTV." 
 
 export default function Retention() {
   return (
@@ -25,14 +25,14 @@ export default function Retention() {
 
         {/* Texto de Apoio */}
         <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
-          Nós confiamos tanto no KStream que oferecemos um teste de qualidade. Teste agora, use à vontade por até 3 horas, depois efetive o seu cadastro conosco.
+          Nós confiamos tanto que oferecemos um teste de qualidade. Teste agora, use à vontade por até 3 horas, depois efetive o seu cadastro conosco.
         </p>
 
         {/* Botão de Ação Principal */}
         <div className="flex flex-col items-center gap-4">
-          {/* BOTÃO AGORA É UM LINK QUE DIRECIONA PARA O TELEGRAM */}
+          {/* BOTÃO AGORA É UM LINK QUE DIRECIONA PARA O WHATSAPP */}
           <a
-            href={TELEGRAM_LINK}
+            href={WHATSAPP_LINK}
             target="_blank"
             rel="noopener noreferrer"
             className="px-12 py-5 rounded-full bg-gradient-to-r from-[#8A00AD] to-[#1BA6EC] text-white text-base font-bold tracking-widest uppercase hover:opacity-90 transition-all transform hover:scale-105 shadow-2xl shadow-[#8A00AD]/20"

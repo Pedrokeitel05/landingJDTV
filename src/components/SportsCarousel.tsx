@@ -37,7 +37,7 @@ export default function SportsCarousel() {
             </span>
           </h2>
           <p className="text-gray-400 max-w-4xl mx-auto text-sm md:text-base leading-relaxed">
-            Com o KStream você não perde um lance. Acompanhe seu time e seu campeonato favorito com nossa programação 24h por dia. Com o KStream você grita GOL antes do seu vizinho.
+            Com o JDtv você não perde um lance. Acompanhe seu time e seu campeonato favorito com nossa programação 24h por dia. Com o KStream você grita GOL antes do seu vizinho.
           </p>
         </div>
 

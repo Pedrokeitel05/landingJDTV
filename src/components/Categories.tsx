@@ -46,7 +46,7 @@ export default function Categories() {
             </span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-base">
-            No KStream você terá acesso a mais de 80.000 conteúdos, tudo em uma única plataforma.
+            No JDtv você terá acesso a mais de 80.000 conteúdos, tudo em uma única plataforma.
           </p>
         </div>
 

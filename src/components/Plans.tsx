@@ -6,9 +6,9 @@ const textGradient = 'bg-gradient-to-r from-[#8A00AD] to-[#1BA6EC] bg-clip-text 
 
 const plans = [
   {
-    name: 'Plano Basic',
+    name: 'Plano Platina',
     period: 'Mensal',
-    price: '29,90',
+    price: '55,00',
     originalPrice: null,
     features: [
       'Acesso em 1 tela',
@@ -19,13 +19,13 @@ const plans = [
     ],
     highlighted: false,
     buttonStyle: 'bg-white text-black hover:bg-gray-200',
-    checkoutLink: 'https://pay.cakto.com.br/k6ni6pm_646372',
+    checkoutLink: 'https://wa.me/5535997318928?text=Olá!%20Desejo%20assinar%20o%20Plano%20Platina%20da%20JDTV.',
   },
   {
-    name: 'Plano Casal',
+    name: 'Plano Premium',
     period: 'Mensal',
-    price: '59,90',
-    originalPrice: '79,96', // Preço original adicionado
+    price: '100,00',
+    originalPrice: '120,00', 
     features: [
       'Acesso em até 2 telas simultâneas',
       'Mais de 10.000 Canais e 80.000 Filmes e Séries.',
@@ -33,27 +33,27 @@ const plans = [
       'Assista no Smartphone/Tablet/TV/TV BOX/Chromecast ou PC.',
       'Acesso mensal',
     ],
-    highlighted: true, // Apenas este destacado
+    highlighted: true,
     badge: 'MAIS VENDIDO',
     buttonStyle: `${standardGradient} text-white hover:opacity-90`,
-    checkoutLink: 'https://pay.cakto.com.br/vdci2ax_646414',
+    checkoutLink: 'https://wa.me/5535997318928?text=Olá!%20Desejo%20assinar%20o%20Plano%20Premium%20da%20JDTV.',
   },
   {
-    name: 'Plano Família',
+    name: 'Plano Gold',
     period: 'Mensal',
-    price: '109,90', // Alterado de 89,90 para 109,90
-    originalPrice: '129,96', // Preço original adicionado
+    price: '135,00',
+    originalPrice: '165,00',
     features: [
-      'Acesso em até 4 telas simultâneas',
+      'Acesso em até 3 telas simultâneas',
       'Mais de 10.000 Canais e 80.000 Filmes e Séries.',
       'Tudo em FHD/4K',
       'Assista no Smartphone/Tablet/TV/TV BOX/Chromecast ou PC.',
       'Acesso mensal',
     ],
-    highlighted: false, // Removido destaque deste
+    highlighted: false,
     badge: 'MELHOR CUSTO',
-    buttonStyle: 'bg-white text-black hover:bg-gray-200', // Alterado para branco
-    checkoutLink: 'https://pay.cakto.com.br/zbyu4hu_646421',
+    buttonStyle: 'bg-white text-black hover:bg-gray-200',
+    checkoutLink: 'https://wa.me/5535997318928?text=Olá!%20Desejo%20assinar%20o%20Plano%20Gold%20da%20JDTV.',
   },
 ];
 
@@ -95,7 +95,7 @@ export default function Plans() {
             </span>
           </h2>
           <p className="text-gray-400 max-w-3xl mx-auto text-lg">
-            Com o KStream, você tem acesso a todos os canais abertos, pagos e streamings que ama. Você aproveita muito mais, por muito menos. Confira os planos abaixo:
+            Com o JDtv, você tem acesso a todos os canais abertos, pagos e streamings que ama. Você aproveita muito mais, por muito menos. Confira os planos abaixo:
           </p>
         </div>
 

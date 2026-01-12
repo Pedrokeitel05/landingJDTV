@@ -130,7 +130,7 @@ export default function Hero() {
             <div className="flex flex-col md:flex-row justify-between md:items-end w-full max-w-full md:max-w-[1130px] gap-6 md:gap-4">
                {/* Texto inferior (Mantido) */}
                <p className="text-gray-300 text-sm md:max-w-[650px] leading-relaxed">
-                Com o Kstream você vai ter acesso +10 mil canais ao vivo na sua Smart TV, tablet ou celular, incluindo Netflix, Amazon Prime, Viki, HBO Max, Disney+ Paramount.
+                Com o JDtv você vai ter acesso +10 mil canais ao vivo na sua Smart TV, tablet ou celular, incluindo Netflix, Amazon Prime, Viki, HBO Max, Disney+ Paramount.
                </p>
                {/* Link "Explore" (Mantido) */}
                <a href="#catalog" className="flex-shrink-0 text-sm text-white underline-offset-4 hover:underline transition-all font-bold border-b-2 border-white/30 pb-0.5 cursor-pointer w-fit">

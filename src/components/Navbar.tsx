@@ -14,9 +14,9 @@ export default function Navbar() {
           {/* Logo KStream */}
           <div className="flex items-center flex-shrink-0">
             <span className="flex items-center justify-center bg-white text-[#0E0E0E] h-[26px] w-[26px] rounded-[4px] mr-1.5 font-bold text-[20px] leading-none">
-              K
+              JD
             </span>
-            <span className="text-white text-[20px] leading-none pt-[3px]">stream</span>
+            <span className="text-white text-[20px] leading-none pt-[3px]">tv</span>
           </div>
 
           {/* Links */}
